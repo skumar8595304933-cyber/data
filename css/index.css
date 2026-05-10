@@ -2,7 +2,7 @@
     height:100vh;
     overflow-x: hidden;
     overflow-y: auto;
-    perspective: 10px;
+    perspective: 11px;
 }
 .container{
     position: relative;
